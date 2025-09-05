@@ -28,6 +28,11 @@
         </select>
     </div>
     <div class="w-50 m-auto d-flex">
+        <span asp-validation-for="Name" class="font-weight-bold text-danger small"></span>
+        <span asp-validation-for="Description" class="font-weight-bold text-danger small"></span>
+        <span asp-validation-for="Price" class="font-weight-bold text-danger small"></span>
+        <span asp-validation-for="Amount" class="font-weight-bold text-danger small"></span>
+       
         <input class="btn btn-success flex-grow-1 mx-1 my-3" type="submit" value="Створити" />
         <a asp-action="Index" class="btn btn-dark flex-grow-1 mx-1 my-3">Повернутися</a>
     </div>

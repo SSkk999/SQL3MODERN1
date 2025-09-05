@@ -1,5 +1,6 @@
 ﻿using SPR421_Shop.Models;
 
+
 namespace SPR421_Shop.Repositories.Categories
 {
     public interface ICategoryRepository
